@@ -80,3 +80,9 @@ all_schema.sql
 auto_scale.sh
 redis.conf
 test.sql
+
+node_modules/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
