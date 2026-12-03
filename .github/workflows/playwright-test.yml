@@ -3,6 +3,10 @@ name: Playwright UI Tests
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "docker_container/project_docker/django/django_community_board/tests/playwright-tests/**"
+      - ".github/workflows/playwright-test.yml"
 
 jobs:
   ui-tests:
