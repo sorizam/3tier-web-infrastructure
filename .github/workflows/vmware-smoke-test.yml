@@ -1,0 +1,20 @@
+
+name: VMware HTTP Smoke Test
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "vmware-smoke-test/**"
+      - ".github/workflows/vmware-smoke-test.yml"
+
+jobs:
+  smoke-test:
+    runs-on: [self-hosted, Linux, X64]
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Run VMware HTTP Smoke Test
+        run: python3 vmware-smoke-test/smoke_test.py
