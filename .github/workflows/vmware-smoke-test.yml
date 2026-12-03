@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "vmware-smoke-test/**"
+      - "docker_container/project_docker/django/django_community_board/tests/vmware-smoke-test/**"
       - ".github/workflows/vmware-smoke-test.yml"
 
 jobs:
@@ -17,4 +17,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run VMware HTTP Smoke Test
-        run: python3 vmware-smoke-test/smoke_test.py
+        run: python3 docker_container/project_docker/django/django_community_board/tests/vmware-smoke-test/smoke_test.py
